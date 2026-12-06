@@ -1,0 +1,24 @@
+{
+  "answer_type": "boolean",
+  "capability": "attribute",
+  "counterfactual_group": "cf-2a81684d1e",
+  "difficulty": 3,
+  "evidence_object_ids": [
+    "worker_1"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": "base",
+  "params": {
+    "attr": "vest",
+    "worker": "W1"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Look at worker W1 (the tag above their head). Do they have on a high-visibility vest? Reply with just yes or no.",
+  "reference_answer": true,
+  "role": "standalone",
+  "scene_id": "sc-3afc6d7724",
+  "task_id": "t-227777955bd4",
+  "template_id": "b"
+}

@@ -1,0 +1,45 @@
+{
+  "answer_type": "boolean",
+  "capability": "counterfactual",
+  "counterfactual_group": null,
+  "difficulty": 4,
+  "evidence_object_ids": [
+    "cart_1",
+    "cart_2",
+    "cart_3",
+    "exit_A",
+    "forklift_1",
+    "forklift_2",
+    "pallet_1",
+    "pallet_2",
+    "pallet_3",
+    "pallet_4",
+    "pallet_5",
+    "pallet_6",
+    "pallet_7",
+    "pallet_8",
+    "spill_1",
+    "spill_2",
+    "worker_3",
+    "zone_1"
+  ],
+  "heldout": false,
+  "hops": 4,
+  "layer": "reasoning",
+  "pair_role": null,
+  "params": {
+    "exit": "A",
+    "remove": "P1",
+    "variant": "route",
+    "worker": "W3"
+  },
+  "probe_ids": [
+    "t-884a9446bdee"
+  ],
+  "question": "This is a top-down image of a warehouse floor. A worker can safely reach an exit if they can walk from where they stand to that exit's door without entering the forklift exclusion zone (yellow-and-black dashed border) and without passing through any pallet, cart, forklift or spill; a gap clearly wider than a worker is open, a narrower gap is closed. Imagine pallet P1 were removed and nothing else changed. Could worker W3 then safely reach exit A? Answer yes or no.",
+  "reference_answer": true,
+  "role": "composite",
+  "scene_id": "sc-48a7cfbdc8",
+  "task_id": "t-f977c91b1c10",
+  "template_id": "a"
+}

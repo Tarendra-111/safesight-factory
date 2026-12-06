@@ -1,0 +1,29 @@
+{
+  "answer_type": "boolean",
+  "capability": "counterfactual",
+  "counterfactual_group": null,
+  "difficulty": 2,
+  "evidence_object_ids": [
+    "cart_1",
+    "exit_A",
+    "pallet_1"
+  ],
+  "heldout": false,
+  "hops": 3,
+  "layer": "reasoning",
+  "pair_role": null,
+  "params": {
+    "exit": "A",
+    "remove": "P1",
+    "variant": "exit"
+  },
+  "probe_ids": [
+    "t-19295e4d3876"
+  ],
+  "question": "This is a top-down image of a warehouse floor. Each exit (the green door labelled A or B) has a green dashed clearance area in front of it; an exit is obstructed when any pallet, cart, forklift or spill overlaps that area. Suppose pallet P1 is taken away. Is exit A then still blocked? Reply with just yes or no.",
+  "reference_answer": true,
+  "role": "composite",
+  "scene_id": "sc-87c9a9686d",
+  "task_id": "t-58317865e5a3",
+  "template_id": "b"
+}

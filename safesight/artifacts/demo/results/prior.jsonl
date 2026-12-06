@@ -1,0 +1,100 @@
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-8cb4d528ff2e"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-83369c69b713"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-f1a5b03f254b"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-e34125d2745c"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-687261666da3"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-1cf93b16d21e"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-51e411f639d1"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-b7a687d718d6"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-767ea152c0d3"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-4647feaf81d9"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-cdab16bd5f07"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-2e2a7c7d7db5"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-db54300553fa"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-9e8270ef7d7d"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-a947beb40a35"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-4eda156e6f8d"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-361ac4421f21"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-32cfe263440d"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-752806978531"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-a679aab78f69"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-8f5a5494c5e7"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-beb8bcc938b3"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-3d09f9cdce40"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-5fab202757c1"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-e0d2a863af65"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-ba63d1016b70"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-22972e7002c5"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-0ed5d3a0e821"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-1e50d8b16d97"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-bc7ba3951372"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-04c5a69ee0e4"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-2402cfaa0371"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-747adf0f28b7"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-5e854a41d53f"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-69726b9c360a"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-8bc6bc7367e5"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-cb2a4e856abd"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-93d430afb683"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-32030d8b6782"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-e4f26a863435"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-2e2ea95f818d"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-d6b45da33e53"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-09b37575a5a4"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-dbb6b8344c11"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-770503687a49"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-f8385328b9c6"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-b343b53a7673"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-0423fe1452b3"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-5aa4f28a10ac"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-58317865e5a3"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-19295e4d3876"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-5af687dc99fd"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-1a42b7235752"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-d2ff7dd98917"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-dc14d6ba07f9"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-b042bc06e55f"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-d31d7627e64c"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-17031a4a5181"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-79ef69697b20"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-226fdeae3d32"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-0be1a281cb85"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-02ce849515a0"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-cf525841af1c"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-ce5a3dac537b"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-2be1693244f1"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-30d09a5e94c6"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-dc46012163fb"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-f977c91b1c10"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-884a9446bdee"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-2946ebeba4ea"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-eccf4cdd83c9"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-720a57f736fb"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-38d38026128b"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-c17e5e0d44d0"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-260bb9bb220b"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-8cca523a1713"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-d5d21e949a41"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-bd53ab8e7701"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-662ccbe05e97"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-51c68600cfab"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-3be5ae848572"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-5c360e1116df"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-ad3807af9a8a"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-10590aa864cb"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-5810cd0d4032"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-52a5af48d8cd"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-c69910a23ea0"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-02e0ca5547ef"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-227777955bd4"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-b6332fbc5020"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": 2, "prompt_version": "p1", "raw_text": "2", "simulated": false, "task_id": "t-bfda36fe7b77"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-847562fc9f5f"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-01c146dcd4ff"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-b7ccffc31eda"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": {"unsafe": true, "violations": ["BLOCKED_EXIT"]}, "prompt_version": "p1", "raw_text": "{\"unsafe\": true, \"violations\": [\"BLOCKED_EXIT\"]}", "simulated": false, "task_id": "t-722e378f0e67"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-06d8f0fdefcf"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-4ebc0081fd21"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-05216fb34541"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": true, "prompt_version": "p1", "raw_text": "yes", "simulated": false, "task_id": "t-09aa93369c84"}
+{"adapter": "prior", "error": null, "latency_ms": 0, "normalized_answer": "BOTH", "prompt_version": "p1", "raw_text": "BOTH", "simulated": false, "task_id": "t-ea5870529bf5"}

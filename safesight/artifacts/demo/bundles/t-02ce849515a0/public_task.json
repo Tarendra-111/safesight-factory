@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. Each exit (the green door labelled A or B) has a green dashed clearance area in front of it; an exit is obstructed when any pallet, cart, forklift or spill overlaps that area. Is exit A obstructed? Answer yes or no.",
+  "task_id": "t-02ce849515a0"
+}

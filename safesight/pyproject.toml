@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safesight"
+version = "1.0.0"
+description = "SafeSight Factory: a neuro-symbolic visual task factory for multimodal model evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.1", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.30"]
+dev = ["pytest>=7.0", "streamlit>=1.30"]
+
+[project.scripts]
+safesight = "safesight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

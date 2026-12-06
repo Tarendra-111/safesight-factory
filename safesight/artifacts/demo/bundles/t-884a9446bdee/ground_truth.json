@@ -1,0 +1,30 @@
+{
+  "answer_type": "integer",
+  "capability": "count_visible",
+  "counterfactual_group": null,
+  "difficulty": 4,
+  "evidence_object_ids": [
+    "pallet_1",
+    "pallet_2",
+    "pallet_3",
+    "pallet_4",
+    "pallet_5",
+    "pallet_6",
+    "pallet_7",
+    "pallet_8"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": null,
+  "params": {
+    "kind": "pallet"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Count the pallets shown on the warehouse floor. Reply with just the number.",
+  "reference_answer": 8,
+  "role": "probe",
+  "scene_id": "sc-48a7cfbdc8",
+  "task_id": "t-884a9446bdee",
+  "template_id": "b"
+}

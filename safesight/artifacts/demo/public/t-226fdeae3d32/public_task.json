@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. The forklift exclusion zone is the area bordered by a yellow-and-black dashed line. Is at least one forklift inside the forklift exclusion zone? Answer yes or no.",
+  "task_id": "t-226fdeae3d32"
+}

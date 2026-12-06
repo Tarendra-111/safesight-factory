@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. A worker can safely reach an exit if they can walk from where they stand to that exit's door without entering the forklift exclusion zone (yellow-and-black dashed border) and without passing through any pallet, cart, forklift or spill; a gap clearly wider than a worker is open, a narrower gap is closed. Is there a safe walking route from worker W2 to exit B? Reply with just yes or no.",
+  "task_id": "t-c17e5e0d44d0"
+}

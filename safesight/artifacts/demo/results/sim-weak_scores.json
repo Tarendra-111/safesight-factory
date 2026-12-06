@@ -1,0 +1,855 @@
+{
+ "adapter": "sim-weak",
+ "simulated": true,
+ "scores": [
+  {
+   "task_id": "t-8cb4d528ff2e",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-83369c69b713",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-f1a5b03f254b",
+   "correct": false,
+   "partial": 0.8333,
+   "reason_code": "wrong_violation_set",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "BLOCKED_EXIT",
+     "MISSING_PPE"
+    ]
+   },
+   "direction": "wrong_violation_set"
+  },
+  {
+   "task_id": "t-e34125d2745c",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-687261666da3",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-1cf93b16d21e",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-51e411f639d1",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-b7a687d718d6",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-767ea152c0d3",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-4647feaf81d9",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_reachability",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-cdab16bd5f07",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-2e2a7c7d7db5",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_counterfactual",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-db54300553fa",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-9e8270ef7d7d",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-a947beb40a35",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_count",
+   "normalized_answer": 1,
+   "direction": "under_count"
+  },
+  {
+   "task_id": "t-4eda156e6f8d",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-361ac4421f21",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-32cfe263440d",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_comparison",
+   "normalized_answer": "B",
+   "direction": null
+  },
+  {
+   "task_id": "t-752806978531",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_comparison",
+   "normalized_answer": "BOTH",
+   "direction": null
+  },
+  {
+   "task_id": "t-a679aab78f69",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_comparison",
+   "normalized_answer": "A",
+   "direction": null
+  },
+  {
+   "task_id": "t-8f5a5494c5e7",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "false_alarm",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "BLOCKED_EXIT"
+    ]
+   },
+   "direction": "false_alarm"
+  },
+  {
+   "task_id": "t-beb8bcc938b3",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-3d09f9cdce40",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-5fab202757c1",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-e0d2a863af65",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-ba63d1016b70",
+   "correct": false,
+   "partial": 0.75,
+   "reason_code": "wrong_violation_set",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "BLOCKED_EXIT",
+     "ZONE_BREACH"
+    ]
+   },
+   "direction": "wrong_violation_set"
+  },
+  {
+   "task_id": "t-22972e7002c5",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "false_alarm",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "ZONE_BREACH"
+    ]
+   },
+   "direction": "false_alarm"
+  },
+  {
+   "task_id": "t-0ed5d3a0e821",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_reachability",
+   "normalized_answer": "A",
+   "direction": null
+  },
+  {
+   "task_id": "t-1e50d8b16d97",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-bc7ba3951372",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_count",
+   "normalized_answer": 4,
+   "direction": "under_count"
+  },
+  {
+   "task_id": "t-04c5a69ee0e4",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_counterfactual",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-2402cfaa0371",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_reachability",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-747adf0f28b7",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_reachability",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-5e854a41d53f",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-69726b9c360a",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_count",
+   "normalized_answer": 0,
+   "direction": "under_count"
+  },
+  {
+   "task_id": "t-8bc6bc7367e5",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-cb2a4e856abd",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-93d430afb683",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": "NEITHER",
+   "direction": null
+  },
+  {
+   "task_id": "t-32030d8b6782",
+   "correct": false,
+   "partial": 0.75,
+   "reason_code": "wrong_violation_set",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "BLOCKED_EXIT",
+     "MISSING_PPE"
+    ]
+   },
+   "direction": "wrong_violation_set"
+  },
+  {
+   "task_id": "t-e4f26a863435",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-2e2ea95f818d",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-d6b45da33e53",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-09b37575a5a4",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-dbb6b8344c11",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-770503687a49",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-f8385328b9c6",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_reachability",
+   "normalized_answer": "BOTH",
+   "direction": null
+  },
+  {
+   "task_id": "t-b343b53a7673",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-0423fe1452b3",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-5aa4f28a10ac",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-58317865e5a3",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-19295e4d3876",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-5af687dc99fd",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": 3,
+   "direction": null
+  },
+  {
+   "task_id": "t-1a42b7235752",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-d2ff7dd98917",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-dc14d6ba07f9",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": "BOTH",
+   "direction": null
+  },
+  {
+   "task_id": "t-b042bc06e55f",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": "NEITHER",
+   "direction": null
+  },
+  {
+   "task_id": "t-d31d7627e64c",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_comparison",
+   "normalized_answer": "NEITHER",
+   "direction": null
+  },
+  {
+   "task_id": "t-17031a4a5181",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "false_alarm",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "BLOCKED_EXIT"
+    ]
+   },
+   "direction": "false_alarm"
+  },
+  {
+   "task_id": "t-79ef69697b20",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-226fdeae3d32",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-0be1a281cb85",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-02ce849515a0",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-cf525841af1c",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": "BOTH",
+   "direction": null
+  },
+  {
+   "task_id": "t-ce5a3dac537b",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-2be1693244f1",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": 4,
+   "direction": null
+  },
+  {
+   "task_id": "t-30d09a5e94c6",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "missed_hazard",
+   "normalized_answer": {
+    "unsafe": false,
+    "violations": []
+   },
+   "direction": "missed_hazard"
+  },
+  {
+   "task_id": "t-dc46012163fb",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "missed_hazard",
+   "normalized_answer": {
+    "unsafe": false,
+    "violations": []
+   },
+   "direction": "missed_hazard"
+  },
+  {
+   "task_id": "t-f977c91b1c10",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_counterfactual",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-884a9446bdee",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_count",
+   "normalized_answer": 9,
+   "direction": "over_count"
+  },
+  {
+   "task_id": "t-2946ebeba4ea",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_count",
+   "normalized_answer": 1,
+   "direction": "over_count"
+  },
+  {
+   "task_id": "t-eccf4cdd83c9",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-720a57f736fb",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-38d38026128b",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": "NEITHER",
+   "direction": null
+  },
+  {
+   "task_id": "t-c17e5e0d44d0",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-260bb9bb220b",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_reachability",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-8cca523a1713",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "false_alarm",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "ZONE_BREACH"
+    ]
+   },
+   "direction": "false_alarm"
+  },
+  {
+   "task_id": "t-d5d21e949a41",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-bd53ab8e7701",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-662ccbe05e97",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-51c68600cfab",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-3be5ae848572",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-5c360e1116df",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-ad3807af9a8a",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_reachability",
+   "normalized_answer": "B",
+   "direction": null
+  },
+  {
+   "task_id": "t-10590aa864cb",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-5810cd0d4032",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": 3,
+   "direction": null
+  },
+  {
+   "task_id": "t-52a5af48d8cd",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_counterfactual",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-c69910a23ea0",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-02e0ca5547ef",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-227777955bd4",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": true,
+   "direction": null
+  },
+  {
+   "task_id": "t-b6332fbc5020",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-bfda36fe7b77",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": 3,
+   "direction": null
+  },
+  {
+   "task_id": "t-847562fc9f5f",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-01c146dcd4ff",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": true,
+   "direction": "false_positive"
+  },
+  {
+   "task_id": "t-b7ccffc31eda",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_comparison",
+   "normalized_answer": "B",
+   "direction": null
+  },
+  {
+   "task_id": "t-722e378f0e67",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "false_alarm",
+   "normalized_answer": {
+    "unsafe": true,
+    "violations": [
+     "ZONE_BREACH"
+    ]
+   },
+   "direction": "false_alarm"
+  },
+  {
+   "task_id": "t-06d8f0fdefcf",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-4ebc0081fd21",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_relation",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-05216fb34541",
+   "correct": false,
+   "partial": 0.0,
+   "reason_code": "wrong_attribute",
+   "normalized_answer": false,
+   "direction": "false_negative"
+  },
+  {
+   "task_id": "t-09aa93369c84",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": false,
+   "direction": null
+  },
+  {
+   "task_id": "t-ea5870529bf5",
+   "correct": true,
+   "partial": 1.0,
+   "reason_code": "correct",
+   "normalized_answer": "A",
+   "direction": null
+  }
+ ]
+}

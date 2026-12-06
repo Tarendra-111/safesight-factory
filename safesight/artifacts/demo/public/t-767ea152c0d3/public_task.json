@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. Is the worker labelled W3 wearing a high-visibility vest? Answer yes or no.",
+  "task_id": "t-767ea152c0d3"
+}

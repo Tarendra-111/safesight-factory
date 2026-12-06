@@ -1,0 +1,24 @@
+{
+  "answer_type": "boolean",
+  "capability": "attribute",
+  "counterfactual_group": "cf-9b1e8cbe09",
+  "difficulty": 3,
+  "evidence_object_ids": [
+    "worker_3"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": "base",
+  "params": {
+    "attr": "vest",
+    "worker": "W3"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Is the worker labelled W3 wearing a high-visibility vest? Answer yes or no.",
+  "reference_answer": true,
+  "role": "standalone",
+  "scene_id": "sc-a16649c204",
+  "task_id": "t-b7a687d718d6",
+  "template_id": "a"
+}

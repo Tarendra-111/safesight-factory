@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. The forklift exclusion zone is the area bordered by a yellow-and-black dashed line. A worker counts as inside a zone when their feet are inside its border. Is the worker labelled W2 inside the forklift exclusion zone? Answer yes or no.",
+  "task_id": "t-d5d21e949a41"
+}

@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. Look at worker W1 (the tag above their head). Do they have on both a hard hat and a high-visibility vest? Reply with just yes or no.",
+  "task_id": "t-05216fb34541"
+}

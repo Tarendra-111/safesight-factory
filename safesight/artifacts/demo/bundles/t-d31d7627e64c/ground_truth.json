@@ -1,0 +1,25 @@
+{
+  "answer_type": "label",
+  "capability": "comparison",
+  "counterfactual_group": "cf-b0e884720f",
+  "difficulty": 4,
+  "evidence_object_ids": [
+    "exit_A",
+    "exit_B",
+    "pallet_19"
+  ],
+  "heldout": false,
+  "hops": 2,
+  "layer": "spatial",
+  "pair_role": "flip",
+  "params": {
+    "mode": "blocked"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Each exit (the green door labelled A or B) has a green dashed clearance area in front of it; an exit is obstructed when any pallet, cart, forklift or spill overlaps that area. Which exit is obstructed? Answer with exactly one of: A, B, BOTH, NEITHER.",
+  "reference_answer": "B",
+  "role": "standalone",
+  "scene_id": "sc-05eb988a22",
+  "task_id": "t-d31d7627e64c",
+  "template_id": "a"
+}

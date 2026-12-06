@@ -1,0 +1,24 @@
+{
+  "answer_type": "boolean",
+  "capability": "attribute",
+  "counterfactual_group": null,
+  "difficulty": 2,
+  "evidence_object_ids": [
+    "worker_3"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": null,
+  "params": {
+    "attr": "both",
+    "worker": "W3"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Is the worker labelled W3 wearing both a hard hat and a high-visibility vest? Answer yes or no.",
+  "reference_answer": false,
+  "role": "probe",
+  "scene_id": "sc-67f761de48",
+  "task_id": "t-1cf93b16d21e",
+  "template_id": "a"
+}

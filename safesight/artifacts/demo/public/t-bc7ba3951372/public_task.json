@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. How many pallets are visible in this image? Answer with a single integer.",
+  "task_id": "t-bc7ba3951372"
+}

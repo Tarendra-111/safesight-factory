@@ -1,0 +1,14 @@
+# Fresh seed + held-out question phrasings: use to detect template overfitting.
+seed: 7770001
+task_count: 60
+difficulties: [1, 2, 3, 4]
+profiles: [warehouse_safety]
+capabilities: [count_visible, attribute, relation, comparison, hazard_rule, reachability, counterfactual]
+renderer: svg
+adapter: random
+output_dir: artifacts/heldout
+split: heldout
+margin_px: 8
+max_probes: 4
+pair_share: 0.25
+control_share: 0.35

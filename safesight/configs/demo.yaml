@@ -1,0 +1,13 @@
+seed: 20261122
+task_count: 100
+difficulties: [1, 2, 3, 4]
+profiles: [warehouse_safety]
+capabilities: [count_visible, attribute, relation, comparison, hazard_rule, reachability, counterfactual]
+renderer: svg
+adapter: random
+output_dir: artifacts/demo
+split: train
+margin_px: 8
+max_probes: 4
+pair_share: 0.25
+control_share: 0.35

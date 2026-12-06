@@ -1,0 +1,277 @@
+{
+  "build_seconds": 13.74,
+  "config": {
+    "adapter": "random",
+    "capabilities": [
+      "count_visible",
+      "attribute",
+      "relation",
+      "comparison",
+      "hazard_rule",
+      "reachability",
+      "counterfactual"
+    ],
+    "control_share": 0.35,
+    "difficulties": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "margin_px": 8,
+    "max_probes": 4,
+    "output_dir": "artifacts/demo",
+    "pair_share": 0.25,
+    "profiles": [
+      "warehouse_safety"
+    ],
+    "renderer": "svg",
+    "seed": 20261122,
+    "split": "train",
+    "task_count": 100
+  },
+  "counts": {
+    "control_pairs": 5,
+    "flip_pairs": 7,
+    "pairs": 12,
+    "scenes": 46,
+    "tasks": 100
+  },
+  "distribution": {
+    "answer_type": {
+      "boolean": 67,
+      "integer": 9,
+      "json": 10,
+      "label": 14
+    },
+    "answers_by_group": {
+      "attribute": {
+        "False": 8,
+        "True": 11
+      },
+      "comparison/blocked": {
+        "B": 1,
+        "BOTH": 1,
+        "NEITHER": 2
+      },
+      "comparison/clear": {
+        "A": 1,
+        "B": 2,
+        "BOTH": 1,
+        "NEITHER": 1
+      },
+      "count_visible": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 3,
+        "4": 1,
+        "5": 1,
+        "8": 1
+      },
+      "counterfactual/exit": {
+        "True": 1
+      },
+      "counterfactual/ppe": {
+        "True": 2
+      },
+      "counterfactual/route": {
+        "False": 1,
+        "True": 1
+      },
+      "hazard_rule": {
+        "unsafe=False": 5,
+        "unsafe=True": 5
+      },
+      "reachability/bool": {
+        "False": 4,
+        "True": 2
+      },
+      "reachability/label": {
+        "A": 1,
+        "B": 1,
+        "BOTH": 2,
+        "NEITHER": 1
+      },
+      "relation/any_forklift_in_zone": {
+        "False": 3,
+        "True": 5
+      },
+      "relation/exit_obstructed": {
+        "False": 7,
+        "True": 6
+      },
+      "relation/pallet_in_corridor": {
+        "False": 3,
+        "True": 2
+      },
+      "relation/worker_in_zone": {
+        "False": 5,
+        "True": 6
+      }
+    },
+    "capability": {
+      "attribute": 19,
+      "comparison": 9,
+      "count_visible": 9,
+      "counterfactual": 5,
+      "hazard_rule": 10,
+      "reachability": 11,
+      "relation": 37
+    },
+    "difficulty": {
+      "1": 30,
+      "2": 28,
+      "3": 21,
+      "4": 21
+    },
+    "hops": {
+      "1": 65,
+      "2": 10,
+      "3": 15,
+      "4": 10
+    },
+    "layer": {
+      "perception": 28,
+      "reasoning": 26,
+      "spatial": 46
+    },
+    "pair_role": {
+      "None": 76,
+      "base": 12,
+      "control": 5,
+      "flip": 7
+    },
+    "role": {
+      "composite": 17,
+      "probe": 39,
+      "standalone": 44
+    },
+    "template": {
+      "a": 44,
+      "b": 56
+    }
+  },
+  "image_hashes": {
+    "sc-05eb988a22": "27d4b2f6cc88eceffe3f2b820375d1abd9e8ec1aae8ba7a247ef9e680fc98887",
+    "sc-0e66080474": "d4a351f0122791b3bc0d0077c7214beffc59bce806ae2353fc91929f992df18a",
+    "sc-23c7954066": "f02dfcd6877038a1ceb7dc443115b226ff8496122c1764e78c719fc9e0224a66",
+    "sc-284776755f": "c0d2355c63b40b766185e3625c163139c110834f6f4b839e138cda904ec192c6",
+    "sc-2a64e904a8": "357aa7eaa487acea2b40f2324182e3f6a64ca1b454ba8d937d5bef7322f142b2",
+    "sc-2fd99f63d5": "0d4a5752edd07e65ab2fe6e743356f02e86ce0fd19e970bb9b719fd260799e88",
+    "sc-301e14e492": "0e7d1370cfb7edfe1ea902491ef1397f952de0aaf559e683ea32b2c436797520",
+    "sc-376f787e38": "8b1d0e69918d9f0314fc00df7b99c5ef1eae440dbc0a2b1e4c28ad9cbc065c2d",
+    "sc-382a76f79b": "d3326a1dc70075b67de57935fbb532a44540c5e99f801391b1256efaa15cd6b9",
+    "sc-3946b818ec": "18506398ee89a2b668810031004bb397300d5ec0e5c0cbfa16718c8d8f8bced2",
+    "sc-3afc6d7724": "903d894d444ec8d5f03af6acbaa6e0970f316633f7a8114555a052b70bf74540",
+    "sc-448c0f9193": "1dccf3444ac40b6c0e69df0d09899c8894a32337d49a1816105056b2c0d92525",
+    "sc-465706fae8": "8446423c734b9058111e5c39e473caec64e25f3ef3bed82bfec01ad4c65568e5",
+    "sc-48a7cfbdc8": "69f129caa1b2acfbc67fb7574df96e051257ac7c9f470db738eaaada20a0c7cf",
+    "sc-4f07939a12": "b80c2d5c4226790a0770832216de18332ca643da8d0a8a2a29da3e43feb1d3c7",
+    "sc-51f3738211": "e688bfd330c3a81c40445f2bfd545ba4016a894b95cb43bd7fdeec7f12490914",
+    "sc-56d4c5640e": "849f5a4694b4916332de501b376365b3a3fecf9966cb6e4da26a06313da6a9e7",
+    "sc-59d05f50ae": "134861823bbbb81c248232a10f37bc0b70fa73b4d39b2582fbb63bf605bdf87b",
+    "sc-5a87d75934": "0c78e774e23758048609e4d3a7b4aedb7f6aef8866dab57df9643cfccb259d5e",
+    "sc-67f761de48": "179e9c926ceff6554de969d5f332e9bd9f6067fdd110bce1966e6fd162625eeb",
+    "sc-6cf024c117": "2932a1e39d9fdb063623b86c94adcd14693f8e17ad78f28a30aa951eba5aa038",
+    "sc-734dd4d45c": "13b9e096cc0218ce73c44bae2c0bd5640455cc2fbfc58ff6d4b249db126dcef3",
+    "sc-7c6da482a8": "c4d0c938908e81294c10a7c1bc52c6e8e6d774d6f9bd3e97b40ee419b4ee672d",
+    "sc-7d3eec08c2": "03740de3cafa5d61cafeaa5b78292d869db6eeec4debd49549057eb5b19c6940",
+    "sc-7deff2caa6": "6b9497734603b1f27ea96df7f8eee9a8df726c8f3fef417047147f8f5a61ae39",
+    "sc-87c9a9686d": "c4089f2add93e5405c4c412ad3dfde7eeab7e9e52b25230d64c242273b923929",
+    "sc-88ddf09a32": "903d7ada487735f4d4d9980942739ea683f08b541eec05bc7f12e7fc7cc9255c",
+    "sc-97e7088d18": "acdc14ec0fd7e43bb4b2351d529c03a22a9a9d0145cfa1131ed7efbbecd2a7c1",
+    "sc-a16649c204": "044334bbc59b94d45a21f82d364c8f625c2121e9659bd6bc278076c146b488c9",
+    "sc-a2e568861b": "c022a571af0ce8bdf7c185f2294e4af4c9713184d8b8f81b2b50c62dfa278681",
+    "sc-aadc587e5a": "a5bbe37b5d6bf771dac3bd897fab2e2e789b7eb9c2ca6dd3ede11c991ca33287",
+    "sc-adb90ee626": "c240f146175c1fb7333dd3dff84fba293af90d87c6be680ea0e585cbe4c1dd3c",
+    "sc-ae342fa77f": "e1496f672469b6e732712e1567106b1672e1c38b38fdc51c7519c6ab3b936704",
+    "sc-b188c1ad21": "c0edde362238496596de59a56f2b93b2229a206d812199be06597b00eb303353",
+    "sc-b1ee5910f4": "8a693cf46d453e22f2dce326b67024d55622eafcaab7684542acf2d91ce1123b",
+    "sc-b2bf9af721": "d8f4bd8bb582c62819442946339cd0c842be7821a01827d0a4c510610ea2f45d",
+    "sc-b9c1840cf5": "1ee3480b915e81fabcd8aae3e155726c315eb163ea7a40b119b94b56ffef0976",
+    "sc-bc85c8c82a": "d489b3a48d8dcb18cbdb2291142072b0ca2964726258560582bcc3cd280eaebd",
+    "sc-befde6f48c": "fe8326d7b67e991a2a74da7fa5717dd4bcee43996259609789652ce53f98606a",
+    "sc-c527ff8bed": "9e449e0f1b4e8e24734b12afc40d641880a4dfa76933d7f9032cd2a3a6a39166",
+    "sc-cf914c68c5": "185621dd8dfebc06906ecd8a86916ea94255379a10d910cb99bd02335fc17ac3",
+    "sc-d586984bd4": "547a610a77b2807611cd6cb47b778ec298eec0ee8feb43caf485624331d34a60",
+    "sc-d68f8e4306": "ee9ca55088b4ad4a1508d3b52b59d0b1eb2281a6f50d74ac2e1476b81ac6673d",
+    "sc-deeef875b7": "f9d8584d207060277c189b50c70fa2390034f184a1d2acba3299c01b762b2d52",
+    "sc-e10963ef22": "2749d68efcb990edeeb38a9c29891afefa50e37fae354241082c6406a5ba63a9",
+    "sc-e825789710": "08cf91f596c62ab97c27e9acf584844e404c34df77713472fbaefe8341d867b8"
+  },
+  "name": "SafeSight Factory",
+  "reproducibility": {
+    "answer_hash": "7172b07b0adcd546d0c1b76620c3ceb9f7d9873daea2008d3a3c12a85fb24b76",
+    "scene_hash": "8a44ed90011e8f19b734694c2b122608a31fdd958aba8d2acdf298725d207275",
+    "task_ids_hash": "5149c5dc9a586e5eb3636f93faef263ead22a9b61f5408bd990252e572b86c15"
+  },
+  "validation": {
+    "all_checks_passed": true,
+    "dataset_checks": true,
+    "mutation_locality": "84/84",
+    "rejected_by_code": {
+      "hazard_rule:no_candidate": 2,
+      "pair:reachability:low_margin": 1,
+      "reachability:low_margin": 1
+    },
+    "tasks_accepted": 100,
+    "units": {
+      "basic": 5,
+      "counterfactual": 5,
+      "hazard_rule": 6,
+      "pair": 12,
+      "reachability": 6
+    }
+  },
+  "variation": {
+    "capabilities": {
+      "attribute": 19,
+      "comparison": 9,
+      "count_visible": 9,
+      "counterfactual": 5,
+      "hazard_rule": 10,
+      "reachability": 11,
+      "relation": 37
+    },
+    "forklift_headings": {
+      "E": 26,
+      "N": 15,
+      "S": 17,
+      "W": 23
+    },
+    "independent_dimensions": 7,
+    "object_count": {
+      "distinct": 22,
+      "max": 36,
+      "min": 7
+    },
+    "ppe_attribute_combinations": {
+      "helmet=False,vest=False": 8,
+      "helmet=False,vest=True": 9,
+      "helmet=True,vest=False": 7,
+      "helmet=True,vest=True": 98
+    },
+    "rule_outcomes": {
+      "BLOCKED_EXIT": 12,
+      "BLOCKED_EXIT,MISSING_PPE": 7,
+      "BLOCKED_EXIT,MISSING_PPE,ZONE_BREACH": 6,
+      "BLOCKED_EXIT,ZONE_BREACH": 2,
+      "MISSING_PPE": 8,
+      "MISSING_PPE,ZONE_BREACH": 3,
+      "SAFE": 7,
+      "ZONE_BREACH": 1
+    },
+    "scenes_with_decoy_exit_sign": 24,
+    "scenes_with_distractors": 38,
+    "scenes_with_near_miss_pallet": 9,
+    "scenes_with_occlusion": 11,
+    "scenes_with_pen_or_barrier": 22
+  },
+  "version": "1.0.0",
+  "versions": {
+    "prompt": "p1",
+    "renderer": "svgpil-1+pillow13.0.0",
+    "rule_set": "warehouse_v1"
+  }
+}

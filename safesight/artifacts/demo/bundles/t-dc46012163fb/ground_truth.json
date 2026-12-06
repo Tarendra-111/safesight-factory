@@ -1,0 +1,34 @@
+{
+  "answer_type": "json",
+  "capability": "hazard_rule",
+  "counterfactual_group": "cf-335cf950e1",
+  "difficulty": 3,
+  "evidence_object_ids": [
+    "exit_A",
+    "exit_B",
+    "forklift_1",
+    "forklift_2",
+    "pallet_1",
+    "worker_1",
+    "worker_2",
+    "worker_3",
+    "zone_1"
+  ],
+  "heldout": false,
+  "hops": 3,
+  "layer": "reasoning",
+  "pair_role": "control",
+  "params": {},
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Three safety rules apply. ZONE_BREACH: a worker (feet inside the border) stands in the forklift exclusion zone (yellow-and-black dashed area) while at least one forklift is also inside that zone. MISSING_PPE: any worker lacks a hard hat or a high-visibility vest. BLOCKED_EXIT: any pallet, cart, forklift or spill overlaps the green dashed clearance area in front of exit A or exit B. The scene is unsafe if at least one rule is violated. Is this scene unsafe? Respond with JSON only: {\"unsafe\": true|false, \"violations\": [codes]} (an empty list if safe).",
+  "reference_answer": {
+    "unsafe": true,
+    "violations": [
+      "BLOCKED_EXIT"
+    ]
+  },
+  "role": "standalone",
+  "scene_id": "sc-a2e568861b",
+  "task_id": "t-dc46012163fb",
+  "template_id": "a"
+}

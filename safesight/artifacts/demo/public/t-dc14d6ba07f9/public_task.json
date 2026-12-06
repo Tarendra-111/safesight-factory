@@ -1,0 +1,6 @@
+{
+  "image": "image.png",
+  "prompt_version": "p1",
+  "question": "This is a top-down image of a warehouse floor. Each exit (the green door labelled A or B) has a green dashed clearance area in front of it; an exit is obstructed when any pallet, cart, forklift or spill overlaps that area. Which of the two exits, A or B, can be used because nothing blocks its clearance area? Reply with one of A, B, BOTH or NEITHER.",
+  "task_id": "t-dc14d6ba07f9"
+}

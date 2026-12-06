@@ -1,0 +1,308 @@
+{
+  "facts": {
+    "count:cart": 2,
+    "count:forklift": 1,
+    "count:pallet": 4,
+    "count:spill": 1,
+    "count:worker": 3,
+    "exit_obstructed:A": true,
+    "exit_obstructed:B": true,
+    "forklift_in_zone:any": false,
+    "in_zone:W1": false,
+    "in_zone:W2": true,
+    "in_zone:W3": false,
+    "pallet_in_corridor:P1:A": false,
+    "pallet_in_corridor:P1:B": false,
+    "pallet_in_corridor:P2:A": true,
+    "pallet_in_corridor:P2:B": false,
+    "pallet_in_corridor:P3:A": false,
+    "pallet_in_corridor:P3:B": false,
+    "pallet_in_corridor:P4:A": false,
+    "pallet_in_corridor:P4:B": false,
+    "ppe:W1:helmet": true,
+    "ppe:W1:vest": true,
+    "ppe:W2:helmet": true,
+    "ppe:W2:vest": true,
+    "ppe:W3:helmet": true,
+    "ppe:W3:vest": true,
+    "reach:W1:A": false,
+    "reach:W1:B": false,
+    "reach:W2:A": null,
+    "reach:W2:B": null,
+    "reach:W3:A": false,
+    "reach:W3:B": false,
+    "violations": [
+      "BLOCKED_EXIT"
+    ]
+  },
+  "scene": {
+    "height": 640,
+    "metadata": {
+      "difficulty": 2,
+      "intent": {
+        "blocked": {
+          "A": true,
+          "B": true
+        },
+        "forklift_in_zone": false,
+        "ppe_violation": false,
+        "worker_in_zone": true
+      },
+      "margin_px": 8,
+      "occlusion": [],
+      "profile": "warehouse_safety",
+      "structures": []
+    },
+    "objects": [
+      {
+        "attributes": {
+          "label": "A",
+          "wall": "right"
+        },
+        "bbox": {
+          "height": 76,
+          "width": 32,
+          "x": 928,
+          "y": 90
+        },
+        "kind": "exit",
+        "object_id": "exit_A",
+        "z_index": 0
+      },
+      {
+        "attributes": {
+          "label": "B",
+          "wall": "right"
+        },
+        "bbox": {
+          "height": 76,
+          "width": 32,
+          "x": 928,
+          "y": 236
+        },
+        "kind": "exit",
+        "object_id": "exit_B",
+        "z_index": 0
+      },
+      {
+        "attributes": {
+          "label": "Z",
+          "zone_type": "forklift_exclusion"
+        },
+        "bbox": {
+          "height": 212,
+          "width": 241,
+          "x": 367,
+          "y": 203
+        },
+        "kind": "zone",
+        "object_id": "zone_1",
+        "z_index": 0
+      },
+      {
+        "attributes": {
+          "helmet": true,
+          "helmet_color": "white",
+          "label": "W1",
+          "shirt_color": "slate",
+          "vest": true,
+          "vest_color": "orange"
+        },
+        "bbox": {
+          "height": 56,
+          "width": 32,
+          "x": 134,
+          "y": 217
+        },
+        "kind": "worker",
+        "object_id": "worker_1",
+        "z_index": 283
+      },
+      {
+        "attributes": {
+          "helmet": true,
+          "helmet_color": "white",
+          "label": "W2",
+          "shirt_color": "teal",
+          "vest": true,
+          "vest_color": "orange"
+        },
+        "bbox": {
+          "height": 56,
+          "width": 32,
+          "x": 418,
+          "y": 309
+        },
+        "kind": "worker",
+        "object_id": "worker_2",
+        "z_index": 375
+      },
+      {
+        "attributes": {
+          "helmet": true,
+          "helmet_color": "yellow",
+          "label": "W3",
+          "shirt_color": "teal",
+          "vest": true,
+          "vest_color": "lime"
+        },
+        "bbox": {
+          "height": 56,
+          "width": 32,
+          "x": 436,
+          "y": 524
+        },
+        "kind": "worker",
+        "object_id": "worker_3",
+        "z_index": 590
+      },
+      {
+        "attributes": {
+          "label": "P1"
+        },
+        "bbox": {
+          "height": 44,
+          "width": 64,
+          "x": 739,
+          "y": 55
+        },
+        "kind": "pallet",
+        "object_id": "pallet_1",
+        "z_index": 109
+      },
+      {
+        "attributes": {
+          "blocker": "A",
+          "label": "P2"
+        },
+        "bbox": {
+          "height": 64,
+          "width": 44,
+          "x": 854,
+          "y": 108
+        },
+        "kind": "pallet",
+        "object_id": "pallet_2",
+        "z_index": 182
+      },
+      {
+        "attributes": {
+          "label": "P3"
+        },
+        "bbox": {
+          "height": 64,
+          "width": 44,
+          "x": 287,
+          "y": 165
+        },
+        "kind": "pallet",
+        "object_id": "pallet_3",
+        "z_index": 239
+      },
+      {
+        "attributes": {
+          "label": "P4"
+        },
+        "bbox": {
+          "height": 44,
+          "width": 64,
+          "x": 696,
+          "y": 525
+        },
+        "kind": "pallet",
+        "object_id": "pallet_4",
+        "z_index": 579
+      },
+      {
+        "attributes": {
+          "color": "blue",
+          "heading": "N"
+        },
+        "bbox": {
+          "height": 92,
+          "width": 56,
+          "x": 805,
+          "y": 412
+        },
+        "kind": "forklift",
+        "object_id": "forklift_1",
+        "z_index": 514
+      },
+      {
+        "attributes": {
+          "blocker": "B"
+        },
+        "bbox": {
+          "height": 36,
+          "width": 48,
+          "x": 858,
+          "y": 252
+        },
+        "kind": "cart",
+        "object_id": "cart_1",
+        "z_index": 298
+      },
+      {
+        "attributes": {
+          "color": "steel"
+        },
+        "bbox": {
+          "height": 36,
+          "width": 48,
+          "x": 209,
+          "y": 454
+        },
+        "kind": "cart",
+        "object_id": "cart_2",
+        "z_index": 500
+      },
+      {
+        "attributes": {},
+        "bbox": {
+          "height": 40,
+          "width": 64,
+          "x": 611,
+          "y": 60
+        },
+        "kind": "spill",
+        "object_id": "spill_1",
+        "z_index": 1
+      },
+      {
+        "attributes": {
+          "text": "SLOW"
+        },
+        "bbox": {
+          "height": 26,
+          "width": 26,
+          "x": 226,
+          "y": 326
+        },
+        "kind": "sign",
+        "object_id": "sign_1",
+        "z_index": 2
+      }
+    ],
+    "relations": [
+      {
+        "object": "zone_1",
+        "subject": "worker_2",
+        "type": "inside_zone"
+      },
+      {
+        "object": "exit_A",
+        "subject": "pallet_2",
+        "type": "obstructs"
+      },
+      {
+        "object": "exit_B",
+        "subject": "cart_1",
+        "type": "obstructs"
+      }
+    ],
+    "rule_set_version": "warehouse_v1",
+    "scene_id": "sc-bc85c8c82a",
+    "seed": 13778132586143,
+    "width": 960
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "answer_type": "boolean",
+  "capability": "attribute",
+  "counterfactual_group": null,
+  "difficulty": 1,
+  "evidence_object_ids": [
+    "worker_1"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": null,
+  "params": {
+    "attr": "both",
+    "worker": "W1"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Look at worker W1 (the tag above their head). Do they have on both a hard hat and a high-visibility vest? Reply with just yes or no.",
+  "reference_answer": true,
+  "role": "probe",
+  "scene_id": "sc-6cf024c117",
+  "task_id": "t-05216fb34541",
+  "template_id": "b"
+}

@@ -1,0 +1,26 @@
+{
+  "answer_type": "boolean",
+  "capability": "relation",
+  "counterfactual_group": "cf-bb482f43c5",
+  "difficulty": 1,
+  "evidence_object_ids": [
+    "exit_A",
+    "pallet_1"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "spatial",
+  "pair_role": "control",
+  "params": {
+    "exit": "A",
+    "pallet": "P1",
+    "subtype": "pallet_in_corridor"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Each exit (the green door labelled A or B) has a green dashed clearance area in front of it; an exit is obstructed when any pallet, cart, forklift or spill overlaps that area. Does pallet P1 overlap the green clearance area of exit A? Answer yes or no.",
+  "reference_answer": false,
+  "role": "standalone",
+  "scene_id": "sc-c527ff8bed",
+  "task_id": "t-83369c69b713",
+  "template_id": "a"
+}

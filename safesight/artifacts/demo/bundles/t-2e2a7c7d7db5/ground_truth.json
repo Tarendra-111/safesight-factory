@@ -1,0 +1,32 @@
+{
+  "answer_type": "boolean",
+  "capability": "counterfactual",
+  "counterfactual_group": null,
+  "difficulty": 1,
+  "evidence_object_ids": [
+    "exit_A",
+    "exit_B",
+    "forklift_1",
+    "worker_1",
+    "worker_2",
+    "zone_1"
+  ],
+  "heldout": false,
+  "hops": 4,
+  "layer": "reasoning",
+  "pair_role": null,
+  "params": {
+    "variant": "ppe",
+    "worker": "W2"
+  },
+  "probe_ids": [
+    "t-db54300553fa",
+    "t-9e8270ef7d7d"
+  ],
+  "question": "This is a top-down image of a warehouse floor. Three safety rules apply. ZONE_BREACH: a worker (feet inside the border) stands in the forklift exclusion zone (yellow-and-black dashed area) while at least one forklift is also inside that zone. MISSING_PPE: any worker lacks a hard hat or a high-visibility vest. BLOCKED_EXIT: any pallet, cart, forklift or spill overlaps the green dashed clearance area in front of exit A or exit B. The scene is unsafe if at least one rule is violated. Suppose worker W2 had complete PPE. Would any rule still be violated? Reply with just yes or no.",
+  "reference_answer": true,
+  "role": "composite",
+  "scene_id": "sc-d68f8e4306",
+  "task_id": "t-2e2a7c7d7db5",
+  "template_id": "b"
+}

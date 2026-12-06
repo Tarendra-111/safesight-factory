@@ -1,0 +1,39 @@
+{
+  "answer_type": "label",
+  "capability": "reachability",
+  "counterfactual_group": null,
+  "difficulty": 2,
+  "evidence_object_ids": [
+    "exit_A",
+    "exit_B",
+    "forklift_1",
+    "forklift_2",
+    "pallet_1",
+    "pallet_2",
+    "pallet_3",
+    "pallet_4",
+    "pallet_5",
+    "spill_1",
+    "spill_2",
+    "worker_1",
+    "zone_1"
+  ],
+  "heldout": false,
+  "hops": 4,
+  "layer": "reasoning",
+  "pair_role": null,
+  "params": {
+    "mode": "label",
+    "worker": "W1"
+  },
+  "probe_ids": [
+    "t-1e50d8b16d97",
+    "t-bc7ba3951372"
+  ],
+  "question": "This is a top-down image of a warehouse floor. A worker can safely reach an exit if they can walk from where they stand to that exit's door without entering the forklift exclusion zone (yellow-and-black dashed border) and without passing through any pallet, cart, forklift or spill; a gap clearly wider than a worker is open, a narrower gap is closed. Which exit(s) can worker W1 safely reach? Answer with exactly one of: A, B, BOTH, NEITHER.",
+  "reference_answer": "B",
+  "role": "composite",
+  "scene_id": "sc-7deff2caa6",
+  "task_id": "t-0ed5d3a0e821",
+  "template_id": "a"
+}

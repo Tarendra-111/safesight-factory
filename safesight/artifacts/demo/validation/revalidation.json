@@ -1,0 +1,1620 @@
+{
+ "summary": {
+  "tasks": 100,
+  "invalid": 0,
+  "invalid_tasks": [],
+  "dataset_checks": {
+   "ok": true,
+   "issues": {
+    "duplicate_task_ids": [],
+    "duplicate_task_content": [],
+    "duplicate_question_per_scene": [],
+    "near_duplicate_scenes": []
+   },
+   "tasks": 100,
+   "scenes": 46
+  }
+ },
+ "results": [
+  {
+   "task_id": "t-8cb4d528ff2e",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-83369c69b713",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-f1a5b03f254b",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-e34125d2745c",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-687261666da3",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-1cf93b16d21e",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-51e411f639d1",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-b7a687d718d6",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-767ea152c0d3",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-4647feaf81d9",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-cdab16bd5f07",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-2e2a7c7d7db5",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-db54300553fa",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-9e8270ef7d7d",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-a947beb40a35",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-4eda156e6f8d",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-361ac4421f21",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-32cfe263440d",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-752806978531",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-a679aab78f69",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-8f5a5494c5e7",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-beb8bcc938b3",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-3d09f9cdce40",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-5fab202757c1",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-e0d2a863af65",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-ba63d1016b70",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-22972e7002c5",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-0ed5d3a0e821",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-1e50d8b16d97",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-bc7ba3951372",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-04c5a69ee0e4",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-2402cfaa0371",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-747adf0f28b7",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-5e854a41d53f",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-69726b9c360a",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-8bc6bc7367e5",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-cb2a4e856abd",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-93d430afb683",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-32030d8b6782",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-e4f26a863435",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-2e2ea95f818d",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-d6b45da33e53",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-09b37575a5a4",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-dbb6b8344c11",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-770503687a49",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-f8385328b9c6",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-b343b53a7673",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-0423fe1452b3",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-5aa4f28a10ac",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-58317865e5a3",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-19295e4d3876",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-5af687dc99fd",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-1a42b7235752",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-d2ff7dd98917",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-dc14d6ba07f9",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-b042bc06e55f",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-d31d7627e64c",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-17031a4a5181",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-79ef69697b20",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-226fdeae3d32",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-0be1a281cb85",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-02ce849515a0",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-cf525841af1c",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-ce5a3dac537b",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-2be1693244f1",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-30d09a5e94c6",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-dc46012163fb",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-f977c91b1c10",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-884a9446bdee",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-2946ebeba4ea",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-eccf4cdd83c9",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-720a57f736fb",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-38d38026128b",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-c17e5e0d44d0",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-260bb9bb220b",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-8cca523a1713",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-d5d21e949a41",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-bd53ab8e7701",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-662ccbe05e97",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-51c68600cfab",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-3be5ae848572",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-5c360e1116df",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-ad3807af9a8a",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-10590aa864cb",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-5810cd0d4032",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-52a5af48d8cd",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-c69910a23ea0",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-02e0ca5547ef",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-227777955bd4",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-b6332fbc5020",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-bfda36fe7b77",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-847562fc9f5f",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-01c146dcd4ff",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-b7ccffc31eda",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-722e378f0e67",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-06d8f0fdefcf",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-4ebc0081fd21",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-05216fb34541",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-09aa93369c84",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  },
+  {
+   "task_id": "t-ea5870529bf5",
+   "valid": true,
+   "checks": {
+    "schema": true,
+    "evidence": true,
+    "visibility": true,
+    "solvability": true,
+    "robustness": true,
+    "ambiguity": true,
+    "leakage": true,
+    "integrity": true
+   },
+   "errors": [],
+   "details": []
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "answer_type": "boolean",
+  "capability": "relation",
+  "counterfactual_group": null,
+  "difficulty": 1,
+  "evidence_object_ids": [
+    "forklift_1",
+    "zone_1"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "spatial",
+  "pair_role": null,
+  "params": {
+    "subtype": "any_forklift_in_zone"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. The forklift exclusion zone is the area bordered by a yellow-and-black dashed line. Does the zone currently contain a forklift? Reply with just yes or no.",
+  "reference_answer": true,
+  "role": "probe",
+  "scene_id": "sc-6cf024c117",
+  "task_id": "t-4ebc0081fd21",
+  "template_id": "b"
+}

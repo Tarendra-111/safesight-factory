@@ -1,0 +1,27 @@
+{
+  "answer_type": "integer",
+  "capability": "count_visible",
+  "counterfactual_group": null,
+  "difficulty": 2,
+  "evidence_object_ids": [
+    "pallet_1",
+    "pallet_2",
+    "pallet_3",
+    "pallet_4",
+    "pallet_5"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": null,
+  "params": {
+    "kind": "pallet"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. How many pallets are visible in this image? Answer with a single integer.",
+  "reference_answer": 5,
+  "role": "probe",
+  "scene_id": "sc-7deff2caa6",
+  "task_id": "t-bc7ba3951372",
+  "template_id": "a"
+}

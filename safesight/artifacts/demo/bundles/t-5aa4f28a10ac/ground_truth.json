@@ -1,0 +1,24 @@
+{
+  "answer_type": "boolean",
+  "capability": "attribute",
+  "counterfactual_group": "cf-da987cbe20",
+  "difficulty": 1,
+  "evidence_object_ids": [
+    "worker_1"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": "flip",
+  "params": {
+    "attr": "helmet",
+    "worker": "W1"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Is the worker labelled W1 wearing a hard hat? Answer yes or no.",
+  "reference_answer": false,
+  "role": "standalone",
+  "scene_id": "sc-4f07939a12",
+  "task_id": "t-5aa4f28a10ac",
+  "template_id": "a"
+}

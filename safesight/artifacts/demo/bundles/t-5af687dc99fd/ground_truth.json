@@ -1,0 +1,25 @@
+{
+  "answer_type": "integer",
+  "capability": "count_visible",
+  "counterfactual_group": null,
+  "difficulty": 3,
+  "evidence_object_ids": [
+    "worker_1",
+    "worker_2",
+    "worker_3"
+  ],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": null,
+  "params": {
+    "kind": "worker"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Count the workers shown on the warehouse floor. Reply with just the number.",
+  "reference_answer": 3,
+  "role": "standalone",
+  "scene_id": "sc-ae342fa77f",
+  "task_id": "t-5af687dc99fd",
+  "template_id": "b"
+}

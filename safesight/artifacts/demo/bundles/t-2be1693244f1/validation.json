@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "ambiguity": true,
+    "evidence": true,
+    "integrity": true,
+    "leakage": true,
+    "robustness": true,
+    "schema": true,
+    "solvability": true,
+    "visibility": true
+  },
+  "details": [],
+  "errors": [],
+  "task_id": "t-2be1693244f1",
+  "valid": true
+}

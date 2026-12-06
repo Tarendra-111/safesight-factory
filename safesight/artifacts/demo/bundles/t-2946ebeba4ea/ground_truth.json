@@ -1,0 +1,21 @@
+{
+  "answer_type": "integer",
+  "capability": "count_visible",
+  "counterfactual_group": null,
+  "difficulty": 1,
+  "evidence_object_ids": [],
+  "heldout": false,
+  "hops": 1,
+  "layer": "perception",
+  "pair_role": null,
+  "params": {
+    "kind": "cart"
+  },
+  "probe_ids": [],
+  "question": "This is a top-down image of a warehouse floor. Count the carts shown on the warehouse floor. Reply with just the number.",
+  "reference_answer": 0,
+  "role": "standalone",
+  "scene_id": "sc-0e66080474",
+  "task_id": "t-2946ebeba4ea",
+  "template_id": "b"
+}

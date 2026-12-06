@@ -1,0 +1,30 @@
+{
+  "adapter": "random",
+  "capabilities": [
+    "count_visible",
+    "attribute",
+    "relation",
+    "comparison",
+    "hazard_rule",
+    "reachability",
+    "counterfactual"
+  ],
+  "control_share": 0.35,
+  "difficulties": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "margin_px": 8,
+  "max_probes": 4,
+  "output_dir": "artifacts/demo",
+  "pair_share": 0.25,
+  "profiles": [
+    "warehouse_safety"
+  ],
+  "renderer": "svg",
+  "seed": 20261122,
+  "split": "train",
+  "task_count": 100
+}
