@@ -27,6 +27,14 @@ def _stretch() -> dict:
 
 
 STRETCH = _stretch()
+
+
+def bars(df, stacked: bool = False) -> None:
+    """Grouped (side-by-side) bars by default: accuracies must never be stacked on top of each other."""
+    try:
+        st.bar_chart(df, stack=stacked)
+    except TypeError:                                   # very old Streamlit without the stack option
+        st.bar_chart(df)
 st.set_page_config(page_title="SafeSight Factory", page_icon=":construction:", layout="wide")
 
 
@@ -80,18 +88,18 @@ with tab_board:
                          "flip-pair acc": m["pairs"]["flip_pair_accuracy"], "stuck on flips": m["pairs"]["stuck_rate"],
                          "composition gap": m["composition"]["composition_gap"]})
         st.dataframe(pd.DataFrame(rows).set_index("model").style.format("{:.0%}", na_rep="n/a"), **STRETCH)
-        cap = pd.DataFrame({label(r.name, r.simulated): {c: v["accuracy"] for c, v in models[r.name]["by_capability"].items()} for r in runs_shown})
-        st.subheader("Accuracy by capability")
-        st.bar_chart(cap)
-        diff = pd.DataFrame({label(r.name, r.simulated): {f"d{k}": v["accuracy"] for k, v in models[r.name]["by_difficulty"].items()} for r in runs_shown})
-        st.subheader("Accuracy by difficulty")
-        st.bar_chart(diff)
+        cap = pd.DataFrame({label(r.name, r.simulated): {c: 100 * v["accuracy"] for c, v in models[r.name]["by_capability"].items()} for r in runs_shown})
+        st.subheader("Accuracy by capability (%)")
+        bars(cap)
+        diff = pd.DataFrame({label(r.name, r.simulated): {f"difficulty {k}": 100 * v["accuracy"] for k, v in models[r.name]["by_difficulty"].items()} for r in runs_shown})
+        st.subheader("Accuracy by difficulty (%)")
+        bars(diff)
 
 with tab_tax:
     st.write("Each composite task has probes on the same image. A failure is blamed on the earliest layer whose probe also failed.")
     if runs_shown:
         tax = pd.DataFrame({label(r.name, r.simulated): models[r.name]["taxonomy"]["counts"] for r in runs_shown}).T[list(TAXONOMY_ORDER)]
-        st.bar_chart(tax)
+        bars(tax, stacked=True)
         st.subheader("Correct vs hallucination vs miss")
         st.dataframe(pd.DataFrame({label(r.name, r.simulated): models[r.name]["outcomes"] for r in runs_shown}).T.fillna(0).astype(int))
         for r in runs_shown:

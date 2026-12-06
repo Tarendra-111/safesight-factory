@@ -121,6 +121,11 @@ class Dataset:
     def image_path(self, scene_id: str) -> Path:
         return self.root / "images" / f"{scene_id}.png"
 
+    def artifact(self, scene_id: str) -> renderer.RenderArtifact:
+        img = self.scene_record(scene_id)["image"]
+        svg = self.root / "images" / f"{scene_id}.svg"
+        return renderer.RenderArtifact(svg, self.image_path(scene_id), svg, img["renderer"], img["svg_sha256"], img["png_sha256"])
+
     def public_tasks(self) -> list[PublicTask]:
         out = []
         for t in self.tasks:

@@ -36,7 +36,7 @@
     ]
   },
   "image": {
-    "png_sha256": "d489b3a48d8dcb18cbdb2291142072b0ca2964726258560582bcc3cd280eaebd",
+    "png_sha256": "3f82f9435c63e6f50a5421daa51e383fb76182ddc7d8a255746d2530ad8bf81b",
     "renderer": "svgpil-1+pillow13.0.0",
     "svg_sha256": "cc703379f855a057a08b8e7f8ce8f69b3ddb62cf78f902fdc384d7012a1ed536"
   },

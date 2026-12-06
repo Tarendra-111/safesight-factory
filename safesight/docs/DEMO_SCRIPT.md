@@ -10,8 +10,9 @@
 | 2:15 | report → *Counterfactual consistency* | "Stuck on flips" = the model ignored the image change. This is what accuracy hides. |
 | 3:00 | report → *Failure taxonomy* | Each composite task ships diagnostic probes on the same image, so a failure is blamed on perception, spatial relation, or reasoning. |
 | 3:45 | `python -m safesight dashboard --input artifacts/demo` → *Task explorer* | Toggle evidence overlay; filter to *hallucination* vs *miss*; open a probe ladder. |
+| 4:00 | `python -m safesight mutate --input artifacts/demo` | Mutation testing: we inject 13 kinds of deliberate defect into accepted tasks and the validator rejects every one for the right reason; honest tasks are never rejected. |
 | 4:30 | `python -m safesight validate --input artifacts/demo` | Fail-closed: occluded, low-margin or leaky tasks never enter. 1,600 tasks across 16 seeds, 0 invalid. |
-| 4:50 | `ANTHROPIC_API_KEY=... python -m safesight evaluate --adapter anthropic` | Swap in any real model with one flag. |
+| 4:50 | `ANTHROPIC_API_KEY=... python -m safesight evaluate --input artifacts/demo --adapter anthropic` then `report` | Swap in any real model with one flag; `findings.md` summarises its strengths and weaknesses, and `blind:` shows how much it really uses the image. |
 
 **Say out loud:** rows marked *SIM* are simulated stand-ins that read ground truth to exercise the harness; they are not evidence about a real model.
 

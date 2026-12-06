@@ -1,0 +1,170 @@
+{
+  "controls": {
+    "tested": 100,
+    "false_rejects": []
+  },
+  "mutations": {
+    "wrong_answer": {
+      "description": "reference answer is wrong",
+      "expected": [
+        "answer_mismatch"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "answer_mismatch": 20,
+        "low_margin": 20
+      }
+    },
+    "answer_type_swap": {
+      "description": "answer type does not fit the capability",
+      "expected": [
+        "schema_invalid"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "schema_invalid": 20
+      }
+    },
+    "drop_evidence": {
+      "description": "evidence trace is missing an object",
+      "expected": [
+        "evidence_mismatch"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "evidence_mismatch": 20
+      }
+    },
+    "ghost_evidence": {
+      "description": "evidence trace names an object that does not exist",
+      "expected": [
+        "schema_invalid"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "schema_invalid": 20
+      }
+    },
+    "leak_object_id": {
+      "description": "question leaks an internal object id",
+      "expected": [
+        "leakage"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "leakage": 20
+      }
+    },
+    "leak_coordinates": {
+      "description": "question leaks a pixel coordinate",
+      "expected": [
+        "leakage"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "leakage": 20
+      }
+    },
+    "bad_difficulty": {
+      "description": "difficulty outside 1..4",
+      "expected": [
+        "schema_invalid"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "schema_invalid": 20
+      }
+    },
+    "occlude_evidence": {
+      "description": "an object hides evidence in front of the camera",
+      "expected": [
+        "evidence_not_visible",
+        "label_not_visible",
+        "evidence_mismatch"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "answer_mismatch": 1,
+        "evidence_mismatch": 6,
+        "evidence_not_visible": 20,
+        "label_not_visible": 9,
+        "low_margin": 1
+      }
+    },
+    "straddle_zone_border": {
+      "description": "worker half in, half out of the zone",
+      "expected": [
+        "ambiguous_straddle"
+      ],
+      "applied": 11,
+      "killed": 11,
+      "codes": {
+        "ambiguous_straddle": 11,
+        "low_margin": 11
+      }
+    },
+    "boundary_nudge": {
+      "description": "worker's feet 3 px inside the zone border",
+      "expected": [
+        "low_margin"
+      ],
+      "applied": 11,
+      "killed": 11,
+      "codes": {
+        "evidence_not_visible": 3,
+        "label_not_visible": 3,
+        "low_margin": 11
+      }
+    },
+    "duplicate_label": {
+      "description": "two workers share the label the question uses",
+      "expected": [
+        "label_not_unique"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "answer_mismatch": 7,
+        "evidence_mismatch": 16,
+        "evidence_not_visible": 2,
+        "label_not_unique": 20,
+        "low_margin": 9,
+        "rule_error": 2
+      }
+    },
+    "tampered_image": {
+      "description": "one pixel of the stored image changed",
+      "expected": [
+        "render_hash_mismatch"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "render_hash_mismatch": 20
+      }
+    },
+    "stale_relations": {
+      "description": "stored relations no longer match the scene",
+      "expected": [
+        "relations_stale"
+      ],
+      "applied": 20,
+      "killed": 20,
+      "codes": {
+        "relations_stale": 20
+      }
+    }
+  },
+  "applied": 242,
+  "killed": 242,
+  "kill_rate": 1.0,
+  "survivors": []
+}

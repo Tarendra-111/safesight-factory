@@ -20,7 +20,7 @@
     "violations": []
   },
   "image": {
-    "png_sha256": "f02dfcd6877038a1ceb7dc443115b226ff8496122c1764e78c719fc9e0224a66",
+    "png_sha256": "6359ce0eb576cc4cf99e32eb087a9f1542f37574c50303492ac627692408c40f",
     "renderer": "svgpil-1+pillow13.0.0",
     "svg_sha256": "d5ea019066247cc5529baa03b76f9f95bfc9cf1792d40ff7c4c9b87ef7e95861"
   },

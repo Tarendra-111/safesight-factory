@@ -16,6 +16,7 @@ import json
 import os
 import random
 import re
+import tempfile
 import time
 import urllib.error
 import urllib.request
@@ -258,9 +259,33 @@ class OpenAICompatibleAdapter(_HttpAdapter):
         return self._guard(call)
 
 
+class BlindAdapter:
+    """Control condition: the same model and prompt, but every image is replaced by a blank floor.
+
+    The gap between a model and its blind twin is the *image gain*: how much of its score really comes
+    from looking at the picture rather than from priors and wording.
+    """
+    simulated = False
+
+    def __init__(self, inner: "VisionModelAdapter", size: tuple[int, int] = (960, 640)):
+        from PIL import Image
+        self.inner = inner
+        self.name = f"blind-{inner.name}"
+        self.blank = Path(tempfile.mkdtemp(prefix="safesight_blank_")) / "image.png"
+        Image.new("RGB", size, (231, 229, 223)).save(self.blank)
+
+    def answer(self, image_path: Path, question: str) -> ModelResponse:
+        return self.inner.answer(self.blank, question)
+
+
 def get_adapter(spec: str, *, tasks: dict[str, TaskSpec] | None = None, seed: int = 0) -> VisionModelAdapter:
-    """Build an adapter from a CLI spec: random | prior | mock | sim:<profile> | anthropic[:model] | openai[:model]."""
+    """Build an adapter from a CLI spec: random | prior | mock | sim:<profile> | anthropic[:model] | openai[:model] | blind:<any real adapter>."""
     kind, _, arg = spec.partition(":")
+    if kind == "blind":
+        inner = get_adapter(arg, tasks=tasks, seed=seed)
+        if getattr(inner, "needs_truth", False):
+            raise AdapterConfigError("blind: wraps a real model or baseline, not a simulated adapter")
+        return BlindAdapter(inner)
     if kind == "random":
         return RandomAdapter(seed)
     if kind == "prior":

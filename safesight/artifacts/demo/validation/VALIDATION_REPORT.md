@@ -1,6 +1,6 @@
 # SafeSight validation report
 
-Seed `20261122` · 100 accepted tasks · 46 scenes · build 13.74s
+Seed `20261122` · 100 accepted tasks · 46 scenes · build 14.17s
 
 ## Accepted-task integrity
 - every accepted task passed all eight checks (schema, evidence, visibility, solvability, robustness, ambiguity, leakage, integrity): **True**

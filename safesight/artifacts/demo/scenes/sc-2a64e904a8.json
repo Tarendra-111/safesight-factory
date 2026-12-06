@@ -49,7 +49,7 @@
     ]
   },
   "image": {
-    "png_sha256": "357aa7eaa487acea2b40f2324182e3f6a64ca1b454ba8d937d5bef7322f142b2",
+    "png_sha256": "4bddfb85c2ea289f4580b323b2b072b091a8ce07a75709f4721e1dbd8eb7a95e",
     "renderer": "svgpil-1+pillow13.0.0",
     "svg_sha256": "644c8a0976810b4fd80516841d39dbc4111269c172e25a5bce0168fd4c979161"
   },

@@ -305,3 +305,57 @@ def write_report(report: EvaluationReport, ds: Dataset, runs: Iterable[ModelRun]
     html_path.write_text(render_html(report, ds, runs), encoding="utf-8")
     (json_path or html_path.with_suffix(".json")).write_text(json.dumps(report.to_dict(), indent=2), encoding="utf-8")
     return html_path
+
+
+# --------------------------------------------------------------------------- #
+# Findings: plain-language strengths and weaknesses, generated from the metrics
+# --------------------------------------------------------------------------- #
+def _ci(a: dict[str, Any]) -> str:
+    return f"{100 * a['accuracy']:.0f}% (95% CI {100 * a['ci_low']:.0f}-{100 * a['ci_high']:.0f}%, n={a['n']})"
+
+
+def findings_markdown(report: EvaluationReport) -> str:
+    models = report.models
+    cnt = report.manifest.get("counts", {})
+    out = ["# Findings: where models are strong and where they break", "",
+           f"Dataset: {cnt.get('tasks', '?')} verified tasks, {cnt.get('scenes', '?')} scenes, {cnt.get('pairs', '?')} counterfactual pairs. "
+           "Every reference answer is computed from the scene graph, never by a model.", ""]
+    real = [m for m in models if not m["simulated"] and m["name"] not in BASELINES and not m["name"].startswith("blind-random")
+            and not m["name"].startswith("blind-prior")]
+    if any(m["simulated"] for m in models):
+        out += ["> Rows marked SIM are simulated stand-ins that read ground truth to exercise the harness. They say nothing about real models.", ""]
+    if not real:
+        out += ["> **No real model has been evaluated yet.** Run `python -m safesight evaluate --input <dir> --adapter anthropic` "
+                "(or `openai`) and re-run `report` to fill in the findings below.", ""]
+    out += ["## Summary", "", "| model | overall | perception | spatial | reasoning | flip-pair acc | stuck on flips | composition gap |", "|---|---|---|---|---|---|---|---|"]
+    for m in models:
+        g = lambda k: pct(m["by_layer"].get(k, {}).get("accuracy"))
+        label = m["name"] + (" (SIM)" if m["simulated"] else "")
+        out.append(f"| {label} | {pct(m['overall']['accuracy'])} | {g('perception')} | {g('spatial')} | {g('reasoning')} | "
+                   f"{pct(m['pairs']['flip_pair_accuracy'])} | {pct(m['pairs']['stuck_rate'])} | {pct(m['composition']['composition_gap'])} |")
+    out.append("")
+    for m in real or [x for x in models if not x["simulated"]]:
+        caps = sorted(m["by_capability"].items(), key=lambda kv: kv[1]["accuracy"], reverse=True)
+        best, worst = caps[:2], caps[-2:]
+        tax = m["taxonomy"]
+        top = max(tax["counts"], key=lambda k: tax["counts"][k]) if tax["failures"] else None
+        out += [f"## {m['name']}", "",
+                f"- **Overall:** {_ci(m['overall'])}.",
+                "- **Strongest:** " + "; ".join(f"{c} {_ci(a)}" for c, a in best) + ".",
+                "- **Weakest:** " + "; ".join(f"{c} {_ci(a)}" for c, a in worst) + ".",
+                "- **By layer:** " + ", ".join(f"{k} {pct(v['accuracy'])}" for k, v in m["by_layer"].items()) + ".",
+                f"- **Main failure source:** {TAX_LABEL.get(top, 'none')} ({tax['counts'].get(top, 0)} of {tax['failures']} failures)." if top else "- **Failures:** none.",
+                f"- **Composition gap:** {pct(m['composition']['composition_gap'])} of composite tasks were still wrong although every probe on the same image was answered correctly.",
+                f"- **Counterfactual pairs:** flip-pair accuracy {pct(m['pairs']['flip_pair_accuracy'])}; the model kept its old answer after the image changed in {pct(m['pairs']['stuck_rate'])} of flip pairs; spurious flips on control pairs {pct(m['pairs']['spurious_flip_rate'])}.",
+                f"- **Wrong-answer style:** hallucination {m['outcomes'].get('hallucination', 0)}, miss {m['outcomes'].get('miss', 0)}, other {m['outcomes'].get('wrong', 0)}, format/error {m['outcomes'].get('format', 0) + m['outcomes'].get('error', 0)}.", ""]
+    by_name = {m["name"]: m for m in models}
+    gains = [(n, by_name[n], by_name["blind-" + n]) for n in by_name if ("blind-" + n) in by_name]
+    if gains:
+        out += ["## Does the model really use the image? (blind control)", "", "| model | with image | blind (blank image) | image gain |", "|---|---|---|---|"]
+        for n, a, b in gains:
+            out.append(f"| {n} | {pct(a['overall']['accuracy'])} | {pct(b['overall']['accuracy'])} | {100 * (a['overall']['accuracy'] - b['overall']['accuracy']):+.0f} pts |")
+        out.append("")
+    out += ["## Caveats", "", "- Synthetic top-down scenes isolate capabilities; they do not certify real-world workplace safety.",
+            "- Small per-capability samples have wide confidence intervals; use `--task-count` and fresh seeds for tighter estimates.",
+            "- Failure attribution uses diagnostic probes on the same image; it is a heuristic, not proof of the internal cause.", ""]
+    return "\n".join(out)

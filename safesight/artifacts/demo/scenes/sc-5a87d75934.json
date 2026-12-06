@@ -24,7 +24,7 @@
     ]
   },
   "image": {
-    "png_sha256": "0c78e774e23758048609e4d3a7b4aedb7f6aef8866dab57df9643cfccb259d5e",
+    "png_sha256": "4c1ae63de00a2e538ba8f1b432fdd4d1585d1e76a27d0463f82186299d708295",
     "renderer": "svgpil-1+pillow13.0.0",
     "svg_sha256": "139630fae423d3ceb4df3dff61944a9785716d78637227a3fe5d2f86259ea38f"
   },

@@ -56,7 +56,7 @@
     "violations": []
   },
   "image": {
-    "png_sha256": "f9d8584d207060277c189b50c70fa2390034f184a1d2acba3299c01b762b2d52",
+    "png_sha256": "b4c7ad8bf035a0886753773c6066680fa20e078b6f37df68c4d57a389fcf0346",
     "renderer": "svgpil-1+pillow13.0.0",
     "svg_sha256": "3b00ffa0deec719164c08708aad22991c7234fa3f330dd16f8c9369931a5b909"
   },

@@ -17,10 +17,19 @@ pip install -e ".[dev]"          # Pillow, PyYAML (+ pytest, streamlit)
 python -m safesight demo         # generate -> validate -> evaluate -> report  (~15 s, 100 tasks)
 open artifacts/demo/report.html
 python -m safesight dashboard --input artifacts/demo
-python -m pytest                 # 139 tests
+python -m pytest                 # 147 tests
 ```
 
-Separate stages: `generate`, `validate`, `evaluate --adapter ...`, `report`, `inspect`.
+**Docker (how judges run it):**
+```bash
+docker build -t safesight .
+docker run --rm -v "$PWD/out:/out" safesight               # demo -> out/demo/report.html
+docker run --rm -v "$PWD/out:/out" safesight mutate --input /out/demo      # validator mutation testing
+```
+(`--build-arg EXTRAS=dev` adds pytest and Streamlit.)
+
+Separate stages: `generate`, `validate`, `mutate`, `evaluate --adapter ...`, `report` (also writes `findings.md`), `inspect`, `dashboard`.
+Blind control: `evaluate --adapter blind:anthropic` sends a blank image with the same prompt; the gap to the normal run is the model's *image gain*.
 Real models: set `ANTHROPIC_API_KEY` (or `OPENAI_API_KEY` / `OPENAI_BASE_URL`) and run
 `python -m safesight evaluate --input artifacts/demo --adapter anthropic --concurrency 4`
 (model via `SAFESIGHT_MODEL`; results are cached per adapter + task + prompt version).
@@ -37,15 +46,14 @@ Real models: set `ANTHROPIC_API_KEY` (or `OPENAI_API_KEY` / `OPENAI_BASE_URL`) a
 | Hard cases | – | boxed-in workers (closed pallet pens), barriers, near-miss placements, decoy EXIT signs, occlusion |
 | Generalisation | one fixed prompt set | 3 phrasings per question, with a **held-out template split** (`configs/heldout.yaml`) and fresh seeds on demand |
 
-## Rubric mapping (weights from the PRD)
+## Judging criteria mapping (organizers' guide)
 
 | Criterion | Evidence |
 |---|---|
-| Implementation 25% | one-command pipeline; CLI + dashboard + static report; 139 tests; 100 tasks in ~15 s |
-| Validity 25% | answers from `rules.py` only; every task has an evidence trace; 8 validation checks; independent pixel-raster and union-find cross-checks of the rules in `tests/test_rules.py`; 16 seeds × 100 tasks stress run, 0 invalid |
-| Variation 20% | object count, positions, PPE attributes + colours, occlusion, distractors, rule outcomes, question capability and phrasing vary independently (`manifest.json → variation`) |
-| Originality 15% | near-miss scenes, counterfactual pairs, probe-ladder taxonomy, composition gap, stuck-on-flips |
-| Impact 15% | the report shows which safety-relevant capabilities fail first: hazard classification and routing, not counting |
+| Implementation & repeatability | one command (`python -m safesight demo`, or `docker run`), fully offline and deterministic: same seed, same dataset; 147 tests; clean-environment install verified |
+| Validity & validation evidence | answers from `rules.py` only; 8 checks per task; **mutation testing** (`mutate`: injected defects, all killed, no honest task rejected); independent pixel-raster and union-find cross-checks; 16 seeds x 100 tasks, 0 invalid |
+| Task quality & novelty | 7 question types up to multi-hop routing and counterfactuals; near-miss scenes, boxed-in workers, decoy EXIT signs; counterfactual pairs; probe-ladder failure taxonomy; held-out phrasings |
+| Practical impact (Track 2 objective) | warehouse safety: the report shows which safety-relevant capabilities fail first (`findings.md`) |
 
 ## Rules (rule set `warehouse_v1`)
 
@@ -71,7 +79,8 @@ Real models: set `ANTHROPIC_API_KEY` (or `OPENAI_API_KEY` / `OPENAI_BASE_URL`) a
 
 ```
 src/safesight/  domain geometry config rules scene_factory renderer evidence validator
-                task_factory dataset adapters runner scorer analysis report dashboard cli
-configs/        demo.yaml heldout.yaml          tests/      139 tests (incl. HTTP stub, Streamlit AppTest)
+                task_factory dataset mutation_testing adapters runner scorer analysis report dashboard cli
+configs/        demo.yaml heldout.yaml          tests/      147 tests (incl. HTTP stub, Streamlit AppTest)
+Dockerfile      repeatable run for judges        docs/       TECHNICAL_EXPLANATION.md DEMO_SCRIPT.md VALIDATION_REPORT.md
 artifacts/demo  generated dataset + report.html docs/       DEMO_SCRIPT.md  VALIDATION_REPORT.md
 ```

@@ -17,7 +17,8 @@ from .analysis import ModelRun
 from .config import PipelineConfig, load_config
 from .dataset import BuildResult, Dataset, build_dataset
 from .domain import ModelResponse
-from .report import BASELINES, build_report, write_report
+from .mutation_testing import mutation_markdown, run_mutation_testing, write_mutation_report
+from .report import BASELINES, build_report, findings_markdown, write_report
 from .runner import run_adapter
 
 DEFAULT_DEMO_ADAPTERS = ("random", "prior", "sim:weak", "sim:medium", "sim:strong")
@@ -44,11 +45,8 @@ def revalidate(ds: Dataset) -> dict[str, Any]:
     """Re-check every stored task from disk (schema, visibility, margins, leakage, render integrity)."""
     results, bad = [], []
     for t in ds.tasks:
-        rec = ds.scene_record(t.scene_id)
         scene = ds.scene(t.scene_id)
-        img = rec["image"]
-        art = renderer.RenderArtifact(ds.root / "images" / f"{t.scene_id}.svg", ds.image_path(t.scene_id),
-                                      ds.root / "images" / f"{t.scene_id}.svg", img["renderer"], img["svg_sha256"], img["png_sha256"])
+        art = ds.artifact(t.scene_id)
         r = validator.validate_task(scene, t, art, margin=int(ds.manifest["config"]["margin_px"]))
         results.append(r.to_dict())
         if not r.valid:
@@ -95,6 +93,8 @@ def run_demo(seed: int | None = None, task_count: int | None = None, output_dir:
     runs = load_runs(ds)
     report = build_report(runs, ds.tasks, ds.manifest)
     path = write_report(report, ds, runs, root / "report.html")
+    (root / "findings.md").write_text(findings_markdown(report), encoding="utf-8")
+    write_mutation_report(ds, run_mutation_testing(ds))
     return DemoResult(root, ds.manifest, built.answer_hashes, path, runs)
 
 
@@ -147,7 +147,7 @@ def build_parser() -> argparse.ArgumentParser:
     v.add_argument("--input", required=True)
     e = sub.add_parser("evaluate", help="run model adapters over a dataset")
     e.add_argument("--input", required=True)
-    e.add_argument("--adapter", action="append", help="random | prior | mock | sim:<strong|medium|weak> | anthropic[:model] | openai[:model]")
+    e.add_argument("--adapter", action="append", help="random | prior | mock | sim:<strong|medium|weak> | anthropic[:model] | openai[:model] | blind:<adapter>")
     e.add_argument("--concurrency", type=int, default=1)
     e.add_argument("--limit", type=int)
     e.add_argument("--force", action="store_true")
@@ -160,6 +160,9 @@ def build_parser() -> argparse.ArgumentParser:
     d.add_argument("--seed", type=int)
     d.add_argument("--task-count", type=int)
     d.add_argument("--adapter", action="append")
+    mu = sub.add_parser("mutate", help="mutation-test the validator: inject defects, expect rejections")
+    mu.add_argument("--input", required=True)
+    mu.add_argument("--per-kind", type=int, default=20)
     i = sub.add_parser("inspect", help="show a counterfactual pair")
     i.add_argument("--input", required=True)
     i.add_argument("--group")
@@ -208,9 +211,15 @@ def main(argv: list[str] | None = None) -> int:
                 raise SystemExit("no results found; run `safesight evaluate` first")
             rep = build_report(runs, ds.tasks, ds.manifest)
             path = write_report(rep, ds, runs, Path(args.output or ds.root / "report.html"))
+            (ds.root / "findings.md").write_text(findings_markdown(rep), encoding="utf-8")
             _print_summary(ds)
             _say(f"report: {path}")
             return 0
+        if args.command == "mutate":
+            result = run_mutation_testing(ds, args.per_kind)
+            write_mutation_report(ds, result)
+            _say(mutation_markdown(result))
+            return 0 if result["killed"] == result["applied"] and not result["controls"]["false_rejects"] else 1
         if args.command == "inspect":
             cmd_inspect(ds, args.group, Path(args.output or ds.root / "inspect_pair.png"))
             return 0
