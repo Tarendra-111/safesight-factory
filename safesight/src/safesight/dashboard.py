@@ -7,6 +7,12 @@ import os
 import sys
 from pathlib import Path
 
+# Hosting services (Streamlit Community Cloud, Spaces) run this file directly without installing the
+# package, so make `import safesight` work from the repository's src/ folder.
+_SRC = str(Path(__file__).resolve().parents[1])
+if _SRC not in sys.path:
+    sys.path.insert(0, _SRC)
+
 import pandas as pd
 import streamlit as st
 from PIL import Image
@@ -42,7 +48,10 @@ def _root() -> str:
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument("--input", default=None)
     known, _ = parser.parse_known_args(sys.argv[1:])
-    return os.environ.get("SAFESIGHT_DIR") or known.input or "artifacts/demo"
+    if os.environ.get("SAFESIGHT_DIR") or known.input:
+        return os.environ.get("SAFESIGHT_DIR") or known.input
+    here = Path("artifacts/demo")
+    return str(here if here.exists() else Path(__file__).resolve().parents[2] / "artifacts" / "demo")
 
 
 @st.cache_resource(show_spinner=False)
