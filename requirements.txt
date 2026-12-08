@@ -1,0 +1,5 @@
+# Used by Streamlit Community Cloud (main file: src/safesight/dashboard.py)
+streamlit>=1.40
+Pillow>=10.1
+PyYAML>=6.0
+pandas
